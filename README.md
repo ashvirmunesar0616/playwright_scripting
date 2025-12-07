@@ -161,9 +161,6 @@ To integrate with GitHub Actions, Jenkins, or similar:
 4. **Screenshots** - Automatically captured after each test
 5. **Parallel execution** - Ensure tests don't share state
 
-## License
-
-[Add your license here]
 
 ## Support
 
