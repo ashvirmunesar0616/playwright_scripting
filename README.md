@@ -7,7 +7,7 @@ Automated end-to-end testing suite using Playwright and pytest for the Automatio
 - ✅ Cart functionality tests (add, delete, checkout)
 - ✅ User authentication tests (register, login)
 - ✅ Payment processing tests
-- ✅ Allure reporting with detailed test steps
+- ✅ HTML reporting with detailed test steps
 - ✅ Parallel test execution with pytest-xdist
 - ✅ Screenshot capture on test completion
 - ✅ Headed mode for visual debugging
@@ -43,7 +43,7 @@ playwright install
 │   ├── test_login_functionality.py   # Authentication tests
 │   └── __pycache__/
 ├── screenshots/                      # Test screenshots (auto-generated)
-├── allure-results/                   # Allure report data (auto-generated)
+├── reports/                          # HTML reports (auto-generated)
 ├── pytest.ini                        # pytest configuration
 ├── requirements.txt                  # Python dependencies
 ├── .gitignore                        # Git ignore rules
@@ -90,6 +90,11 @@ addopts = --headed -n auto
 **Options:**
 - `--headed` - Show browser window during execution (remove for headless)
 - `-n auto` - Run tests in parallel using all CPU cores
+
+To generate HTML reports, use:
+```bash
+pytest --html=reports/report.html --self-contained-html
+```
 
 ## Test Cases
 
